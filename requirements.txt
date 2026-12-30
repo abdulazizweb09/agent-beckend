@@ -45,3 +45,4 @@ dj-database-url==2.2.0
 
 # Durable workflow (Temporal Python SDK)
 temporalio==1.37.0; python_version >= "3.11"
+gunicorn
