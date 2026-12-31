@@ -21,4 +21,5 @@ if [ "$1" = "beat" ]; then
   exec celery -A config beat -l "${LOG_LEVEL:-info}" "$@"
 fi
 
-exec daphne -b 0.0.0.0 -p 8000 config.asgi:application
+# exec daphne -b 0.0.0.0 -p 8000 config.asgi:application
+exec daphne -b 0.0.0.0 -p "${PORT:-8000}" config.asgi:application
